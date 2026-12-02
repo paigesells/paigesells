@@ -10,9 +10,9 @@ minor in Constitutional Democracy.
 I'm passionate about digital storytelling, audience engagement,
 creative strategy and connecting people with meaningful content.
 
-- Currently working as a Senior Digital Producer at KOMU 8 News.
-- Currently expanding my skills in social media strategy, web design, digital analytics
-  and multimedia storytelling.
+- Currently working as a Senior Digital Producer at KOMU 8 News. I'm also
+  expanding my skills in social media strategy, web design,
+  digital analytics and multimedia storytelling.
 - Seeking full-time professional opportunities following my
   graduation in May 2027.
 - Pronouns: She/Her
