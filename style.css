@@ -1,0 +1,50 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background-color: #fff8fa; color: #241c22; font-family: Arial, sans-serif; line-height: 1.6; }
+h2 { font-family: Georgia, serif; color: #d31370; font-size: 2.5rem; }
+h3 { font-family: Georgia, serif; font-size: 1.4rem; }
+p { margin-bottom: 15px; }
+a { color: #d31370; }
+header { background-color: #f8d9e6; padding: 20px; text-align: center; border-bottom: 2px solid #d31370; }
+#masthead { font-family: Georgia, serif; font-size: 2.5rem; color: #d31370; letter-spacing: 3px; }
+nav { margin-top: 10px; }
+nav a { color: #241c22; text-decoration: none; font-size: .9rem; margin: 15px; }
+nav a:hover, nav .active { color: #d31370; border-bottom: 2px solid #d31370; }
+.topsection { display: flex; align-items: center; padding: 50px 5%; }
+.intro { width: 60%; padding: 20px; }
+.intro h2 { font-size: 4.5rem; line-height: 1.1; margin-bottom: 25px; }
+.subtitle { text-transform: uppercase; font-size: .85rem; letter-spacing: 2px; margin-bottom: 20px; }
+.portrait { width: 40%; padding: 20px; }
+.portrait img { width: 100%; border: 4px solid #d31370; box-shadow: 12px 12px #f8d9e6; }
+.button, .outlinebutton { display: inline-block; text-decoration: none; padding: 12px 20px; margin: 15px 5px 5px 0; border: 2px solid #d31370; }
+.button { background-color: #d31370; color: white; }
+.button:hover { background-color: #241c22; border-color: #241c22; }
+.outlinebutton:hover { background-color: #d31370; color: white; }
+.banner { background-color: #d31370; color: white; text-align: center; padding: 15px; letter-spacing: 2px; font-size: .85rem; }
+.banner p { margin: 0; }
+.sectionheading { text-align: center; padding: 35px 20px 10px; }
+.interests { display: flex; padding: 20px 5% 40px; }
+.interest { background-color: #f8d9e6; width: 33.33%; padding: 25px; margin: 10px; border-top: 4px solid #d31370; }
+.number { color: #d31370; font-size: 1.2rem; font-weight: bold; }
+.pageheading { text-align: center; padding: 50px 20px; background-color: #f8d9e6; }
+.pageheading h2 { font-size: 3.5rem; }
+.pagecontent { max-width: 1000px; margin: 0 auto; padding: 40px 5%; }
+.pagecontent h2 { margin: 30px 0 20px; }
+.pagecontent h3 { margin: 25px 0 10px; }
+.sample { display: block; max-width: 100%; width: 420px; margin: 20px 0; border: 2px solid #d31370; }
+.contactsection { background-color: #f8d9e6; text-align: center; padding: 50px 20px; }
+footer { background-color: #241c22; color: white; text-align: center; padding: 25px; font-size: .85rem; }
+footer a { color: #f8d9e6; text-decoration: none; }
+footer p { margin-bottom: 5px; }
+@media (max-width: 600px) {
+    #masthead { font-size: 2rem; }
+    nav a { display: inline-block; margin: 5px 8px; }
+    .topsection { flex-direction: column; padding: 25px 5%; }
+    .intro { width: 100%; }
+    .intro h2 { font-size: 3rem; }
+    .portrait { width: 90%; }
+    .interests { flex-direction: column; }
+    .interest { width: 100%; margin: 10px 0; }
+    .pageheading h2 { font-size: 2.5rem; }
+    .banner { font-size: .7rem; }
+}
+@media (min-width: 1200px) { body { max-width: 1400px; margin: 0 auto; } }
